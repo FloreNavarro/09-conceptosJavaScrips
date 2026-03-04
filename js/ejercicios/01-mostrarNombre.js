@@ -11,4 +11,4 @@ console.log(nombre)
 alert("tu nombre y apellido es: " + nombre + ", " + apellido)
 
 document.writeln("<p>Tu nombre y apellido es: " + nombre + ", " + apellido + "</p>") //escribe en el documento, como que tire texto dentro del html pero no lo coloca dentro de ninguna etiqueta
-document.writeln("<p>Tu nombre y apellido es: {$nombre}, {$apellido}, </p>"
+document.writeln("<p>Tu nombre y apellido es: {$nombre}, {$apellido}, </p>")
